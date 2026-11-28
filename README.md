@@ -13,7 +13,7 @@ The website introduces me, my background, my skills and my projects. It is built
 - **Home** — short introduction and profile photo.
 - **About** — an interactive platformer game. Move with **A** and **D**, jump with **Space**, and hit the blocks to reveal information about me (background, university, reading and video games).
 - **Qualifications & Activities** — languages, test scores, programming level, swimming and gym.
-- **Projects** — Project 1 (Logic Gates): a playable OR gate, the team contribution table, a team photo and a link to our video.
+- **Projects** — Project 1 (Logic Gates), Project 2 (Hour of Code), and Project 3 (Algorithms & Routes). Each project includes team contributions, a team photo and a link to the project video.
 
 ## Files
 
@@ -21,6 +21,8 @@ The website introduces me, my background, my skills and my projects. It is built
 - `style.css` — design and responsive layout
 - `script.js` — the About game and the OR gate demo
 - `project-1-team.png` — Project 1 team photo
+- `project-2-team.png` — Project 2 team photo
+- `project-3-team.png` — Project 3 team photo
 
 ## How to view locally
 

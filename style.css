@@ -867,6 +867,10 @@ h2 {
   box-shadow: 0 16px 45px rgb(52 73 57 / 5%);
 }
 
+.project-card + .project-card {
+  margin-top: 18px;
+}
+
 .project-card-heading {
   display: flex;
   align-items: flex-start;
